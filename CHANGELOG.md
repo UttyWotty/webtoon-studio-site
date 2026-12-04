@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Commits use the GitHub noreply address; `.claude/harness.json` requires it instead of the personal email.
+
 ### Added
 
 - `techdebt.md` with the open tech debt.
