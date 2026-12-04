@@ -33,6 +33,7 @@ receive orders without the visitor's email app.
 - `assets/app.js`: language switch, prices and the form.
 - `assets/style.css`: the look; colours are tokens on `:root`.
 - `assets/img/`: showcase images from the Closing and the offer samples.
+- `techdebt.md`: open tech debt.
 
 ## Tests
 
