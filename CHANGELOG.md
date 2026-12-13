@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- README structure lists the marketing asset folders, `tests/` and `package.json`.
+
 ## [0.12.1] - 2026-12-04
 
 ### Changed

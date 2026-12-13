@@ -33,6 +33,9 @@ receive orders without the visitor's email app.
 - `assets/app.js`: language switch, prices and the form.
 - `assets/style.css`: the look; colours are tokens on `:root`.
 - `assets/img/`: showcase images from the Closing and the offer samples.
+- `assets/fiverr/`, `assets/kmong/`, `assets/listing/`, `assets/social/`: marketplace listing images and social
+  posts and reels; no page uses them.
+- `tests/order.test.mjs`: tests for `assets/order.js`; `package.json` only marks the files as ES modules.
 - `techdebt.md`: open tech debt.
 
 ## Tests
